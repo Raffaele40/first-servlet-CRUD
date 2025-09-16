@@ -1,0 +1,142 @@
+@charset "UTF-8";
+
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: content-box;
+	font-family: poppins;
+}
+
+
+body{
+	background-color:#e3faf7;
+}
+
+nav{
+	display: flex;
+	justify-content: center;
+	gap: 60px;
+	padding: 25px;
+}
+
+.welcome{
+	padding: 35px;
+	color:   #176957 ; 
+	background-color:  #e8f3f0; 
+	font-size: 60px;
+	border-style: dashed; 
+	border-color:   #176957 ;
+	border-radius: 20px;
+	
+}
+
+
+.home_div{
+	align-items: center;
+	align-content: center;
+	padding: 15px;
+}
+
+.nav_div{
+	display: flex;
+	flex-direction: row;
+	align-self: center;
+}
+
+.div_separator{
+	width: 485px;
+}
+
+.nav_buttons{
+	text-decoration: none;
+	background-color: #c7eee6 ;
+	border-style: solid;
+	border-width: 2px;
+	border-radius: 40px;
+	border-color: #9ed1c6;
+	color:  #4c8077 ;
+	font-size: larger;
+	padding: 13px;
+}
+
+.nav_buttons:hover{
+	background-color: #9ed1c6;
+	border-color:  #4c8077 ;
+	color: white;
+}
+
+.nav_buttons:active{
+	background-color: #c7eee6 ;
+	border-color: #9ed1c6;
+	padding: 11px;
+	margin: 2px;
+}
+
+.container_form{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.container{
+	display: flex;
+	flex-flow: column wrap;
+	justify-content: center;
+	align-self: center;
+	align-items: center;
+	border-radius: 20px;
+	gap: 30px;
+	border-style: solid;
+	border-color:#609e91;
+	background-color: #a8dbd0;
+	padding-left: 10px;
+	padding-right: 10px;
+	padding-top: 15px;
+	padding-bottom: 15px;
+}
+
+.container_son{
+	display: flex;
+	justify-content: center;
+}
+
+.container_genders{
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	flex-direction: column;
+	width: 320px;
+}
+	
+.genders{
+	display: flex;
+	gap: 20px;
+}	
+	
+.buttons{
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+}	
+
+input{	
+	border-radius: 8px  !important;
+	border-bottom-color: black;
+	border-style: ridge;
+	width: 23vw;
+}
+
+table{
+	border-collapse: collapse;
+	width: 70%;
+	margin: 40px;
+}
+
+::placeholder{
+	text-align: center;
+}
+
+
+
+
+
